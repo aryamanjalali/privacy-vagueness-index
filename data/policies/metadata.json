@@ -1,0 +1,28 @@
+{
+  "total_companies": 15,
+  "successful_scrapes": 10,
+  "companies": [
+    "Google",
+    "Twitter",
+    "Microsoft",
+    "Apple",
+    "Netflix",
+    "LinkedIn",
+    "TikTok",
+    "Snapchat",
+    "Airbnb",
+    "Spotify"
+  ],
+  "text_lengths": {
+    "Google": 64264,
+    "Twitter": 32754,
+    "Microsoft": 318302,
+    "Apple": 27980,
+    "Netflix": 70323,
+    "LinkedIn": 41994,
+    "TikTok": 29905,
+    "Snapchat": 32848,
+    "Airbnb": 1731,
+    "Spotify": 39225
+  }
+}
